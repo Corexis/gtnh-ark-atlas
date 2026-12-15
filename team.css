@@ -2,9 +2,9 @@
 *{box-sizing:border-box}
 body,h1,h2,h3,p,ol{margin:0}
 nav,main,footer{width:min(1180px,90%);margin:auto}
-a,button,select,summary{cursor:pointer}
+a,button,select{cursor:pointer}
 a{color:inherit;text-decoration:none}
-a:hover,summary:hover{color:var(--gold)}
+a:hover{color:var(--gold)}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
 header{border-bottom:1px solid var(--line)}
 nav,footer,.heading,.logo,.action,label,#list a{display:flex;align-items:center}
@@ -31,7 +31,7 @@ label{height:44px;padding:0 14px;gap:10px;width:320px;color:var(--cyan)}
 label span{font:28px/1 system-ui;transform:translateY(-2px)}
 input{font:inherit;background:transparent;color:inherit;border:0;width:100%;min-width:0}
 input::placeholder{color:var(--soft)}
-#hint,code,footer,#guide li,details p{color:var(--soft)}
+#hint,code,footer,#guide li{color:var(--soft)}
 #hint{font-size:.9rem;margin:15px 0 20px}
 #list{max-height:485px;overflow:auto;padding-inline:3px 12px;scrollbar-color:#476076 transparent}
 #list>div{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 170px 120px 218px;gap:12px;min-height:64px;padding:12px 0;border-top:1px solid var(--line)}
@@ -44,9 +44,7 @@ ol{padding:0;display:grid;grid-template-columns:repeat(3,1fr);list-style:none;ga
 li{counter-increment:step}
 li:before{display:block;color:var(--gold);content:counter(step,decimal-leading-zero);font:1rem ui-monospace,Menlo,monospace}
 h3{font-size:1.18rem;color:var(--ink);margin:10px 0}
-details,footer{border-top:1px solid var(--line);padding:22px 0}
-summary,details a{color:var(--cyan)}
-details p{max-width:840px;margin-top:16px}
+footer{border-top:1px solid var(--line);padding:22px 0}
 #notice:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--cyan);color:#09151d;padding:10px 16px;border-radius:7px;width:max-content;max-width:95%}
 @media(max-width:1050px){
 .ship{width:68%}.intro{max-width:33%;font-size:1rem}

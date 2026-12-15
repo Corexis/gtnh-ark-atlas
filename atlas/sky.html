@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Установка неба · Industrial Space Ark</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    article {max-width:48rem;margin:auto;padding:2rem 1.25rem 4rem;line-height:1.65;overflow-wrap:anywhere}
+    article h1 {font-size:1.8rem;margin:1rem 0 .4rem}
+    article h2 {font-size:1.2rem;margin:1.6rem 0 .4rem;color:var(--gold);text-transform:none;letter-spacing:normal}
+    article a {color:var(--accent)}
+    article p,article li {margin:.6rem 0}
+    ol {padding-left:1.4rem}
+    code,pre {background:var(--paper);color:var(--text)}
+    pre {padding:.8rem 1rem;border-left:3px solid var(--accent);white-space:pre-wrap}
+    .pack {display:inline-block;border:1px solid var(--accent);border-radius:6px;padding:.45rem .9rem;margin:.6rem 0}
+  </style>
+</head>
+<body>
+<article>
+  <a href="index.html">← Атлас корабля</a>
+  <h1>Звёздное небо Ark</h1>
+  <p>GTNH +869 · Angelica 2.2.50 · Personal Dimension 182</p>
+  <p>Каждый игрок устанавливает пак на своём клиенте. Владелец измерения один раз настраивает общее небо. Если вы получили атлас архивом, распакуйте его целиком.</p>
+  <a class="pack" href="Ark-Sky-182.zip" download>Скачать Ark-Sky-182.zip · 1,3 МБ</a>
+  <h2>Каждому игроку</h2>
+  <ol>
+    <li>Закройте Minecraft. В Prism Launcher откройте папку нужной сборки и перейдите в <code>.minecraft</code>. Сохраните копии двух файлов настроек перед правкой.</li>
+    <li>Скопируйте <code>Ark-Sky-182.zip</code> из папки атласа в <code>resourcepacks</code>. Сам ZIP с небом оставьте запакованным. Пак Titanium для этого не нужен.</li>
+    <li>В <code>config/angelica-modules.cfg</code> проверьте параметр
+      <pre>B:enableMCPatcherForgeFeatures=true</pre></li>
+    <li>В <code>config/mcpatcherforge.cfg</code> найдите секцию <code>better_skies</code>. Измените в ней только две строки, сохранив остальные настройки.
+      <pre>B:enabled=true
+B:skybox=true</pre></li>
+    <li>Запустите игру. В меню «Настройки → Наборы ресурсов» активируйте <strong>Ark-Sky-182</strong> и поднимите его выше других паков неба. Для первой проверки отключите шейдеры.</li>
+  </ol>
+  <h2>Владельцу измерения</h2>
+  <p>В меню PersonalSpace для DIM 182 выберите <strong>Vanilla sky (0)</strong>. Задайте цвет <code>#050A13</code> (RGB 5, 10, 19), яркость встроенных звёзд 0, постоянную ночь и отключите облака. Эти настройки общие для всех игроков в измерении. Режимы Barnada C и Outer Space используют собственную отрисовку.</p>
+  <p>Сервер Ark использует <strong>DIM 182</strong>. В паке уже есть папка <code>assets/minecraft/mcpatcher/sky/world182</code>. Переименовывать её не нужно. Если вы скачали прежний пак для DIM 180, для сервера выберите Ark-Sky-182.</p>
+  <p>В локальном мире Ark-Team-869 используется DIM 180. По умолчанию атлас копирует команды <code>/cofh tpx</code> для сервера в DIM 182. Для одиночной игры выберите «Локально · DIM 180» в шапке атласа. У команд <code>/warp</code> место назначения задаёт администратор.</p>
+  <h2>Как проверить и отключить</h2>
+  <p>Перезайдите в измерение. Ищите планету на западе, немного южнее и ниже горизонта. На севере в створе SG ожидаются звёзды. Если видна обычная луна, проверьте приоритет паков, номер DIM и оба флага Better Skies.</p>
+  <p>Чтобы отключить небо, снимите пак в игре, закройте клиент и верните прежние значения изменённых параметров. Владелец при необходимости отдельно возвращает прежние настройки PersonalSpace.</p>
+</article>
+</body>
+</html>

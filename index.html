@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Industrial Space Ark · Навигация команды</title>
+  <link rel="stylesheet" href="team.css">
+  <script defer src="rooms.js"></script>
+  <script defer src="team.js"></script>
+</head>
+<body id="top">
+<header><nav>
+  <a class="logo" href="#top" aria-label="Ark, наверх">
+    <svg width="32" height="36" viewBox="0 0 42 44" fill="currentColor" aria-hidden="true"><path d="M21 1 39 36 25 29 21 18 17 29 3 36Z"/><path d="M21 28 26 41 21 38 16 41Z" fill="white"/></svg>ARK
+  </a>
+  <a href="#warps">Варпы</a><a href="#guide">Сборка</a><a href="atlas/sky.html">Небо</a>
+  <select id="world" aria-label="Выберите мир"></select>
+</nav></header>
+<main>
+  <section class="hero">
+    <div class="ship"><img src="hero.png" alt="Общий вид корабля с носовым мостом, центральным кольцом и двумя крыльями"></div>
+    <div class="intro">
+      <p class="mono">GT NEW HORIZONS &nbsp; / &nbsp; +869 &nbsp; / &nbsp; <span id="revision"></span></p>
+      <h1>Industrial <br>Space Ark</h1>
+      <p>Найдите отсек, скопируйте варп и откройте место для машины на 3D-модели.</p>
+      <a href="atlas/index.html" class="action" data-room="">Открыть атлас <span>↗</span></a>
+    </div>
+  </section>
+  <section id="warps">
+    <div class="heading">
+      <h2>Варпы <span id="count" aria-live="polite"></span></h2>
+      <label><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Отсек, машина или варп" aria-label="Найти отсек, машину или варп"></label>
+    </div>
+    <p id="hint"></p>
+    <div id="list" tabindex="0" role="region" aria-label="Список отсеков"></div>
+    <noscript>Для поиска и копирования включите JavaScript.</noscript>
+  </section>
+  <section id="guide">
+    <h2>Сборка в отсеке</h2>
+    <ol>
+      <li><h3>Сверьте точку</h3>Выберите мир и откройте отсек в атласе. Поиск по машине покажет проектное положение контроллера. В режиме «План» проверьте высоту среза и ориентацию.</li>
+      <li><h3>Оставьте доступ</h3>Машины и сети собираем вручную. Сначала проверьте общие стенки, стороны подключения и путь до техэтажа. Сохраните проходы к люкам и лестницам.</li>
+      <li><h3>Испытайте одну машину</h3>Проверьте формирование, обслуживание, питание и результат рецепта. После перезагрузки повторите проверку. В отчёте укажите отсек, XYZ и приложите кадр.</li>
+    </ol>
+    <details><summary>Что проверить в W8I и W8O</summary>
+      <p><a data-room="W8I" href="atlas/index.html#W8I">W8I</a> · С Night Vision сравните западные окна на X1522, Z−128 с высоты 56 и 78. Нижний проём смотрит в соседний зал. Это точки для полёта.</p>
+      <p><a data-room="W8O" href="atlas/index.html#W8O">W8O</a> · У Matter Fabrication CPU проверьте первую пару ME на X1286, Z−3. Вход на Y37, выход на Y38, кабель на Y39. Включите дополнительные стороны у обоих люков и проверьте каналы до сборки остальных пар.</p>
+    </details>
+  </section>
+</main>
+<footer><span>ARK / <span id="version"></span></span><a href="#top">Наверх ↑</a></footer>
+<div role="status" id="notice"></div>
+</body>
+</html>
